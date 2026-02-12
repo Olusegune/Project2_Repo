@@ -1,0 +1,14 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #10131a; color: #f1f1f1; }
+.layout { display: grid; grid-template-columns: 320px 1fr; min-height: 100vh; }
+aside { padding: 16px; border-right: 1px solid #333; }
+main { padding: 16px; }
+section { margin-bottom: 20px; background: #171d28; padding: 12px; border-radius: 8px; }
+.row { display: flex; gap: 8px; margin-bottom: 8px; }
+input, button { padding: 8px; border-radius: 6px; border: 1px solid #444; background: #222a38; color: #fff; }
+button { cursor: pointer; }
+button.link { background: none; border: none; color: #9dd3ff; text-align: left; padding: 4px 0; }
+pre { background: #0d1117; padding: 8px; border-radius: 6px; overflow: auto; }
+.chatbox { max-height: 180px; overflow: auto; background: #0d1117; padding: 8px; border-radius: 6px; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(220px, 1fr)); gap: 10px; }
+label { display: flex; flex-direction: column; gap: 4px; }
+.error { color: #ff7f7f; }

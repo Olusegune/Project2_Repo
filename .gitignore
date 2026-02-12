@@ -1,0 +1,9 @@
+node_modules/
+frontend/dist/
+dist-electron/
+*.log
+__pycache__/
+*.pyc
+backend/build/
+backend/dist/
+*.spec
